@@ -1,0 +1,35 @@
+from Insercion_datos.Insertar_categorias import insertar_categorias
+from Insercion_datos.Insertar_marcas import insertar_marcas
+from Insercion_datos.Insertar_colores import insertar_colores
+from Insercion_datos.Insertar_tallas import insertar_tallas
+from Insercion_datos.Insertar_generos import insertar_generos
+from Insercion_datos.Insertar_metodos_pago import insertar_metodos_pago
+from Insercion_datos.Insertar_sucursales import insertar_sucursales
+from Insercion_datos.Insertar_proveedores import insertar_proveedores
+from Insercion_datos.Insertar_clientes import insertar_clientes
+from Insercion_datos.Insertar_empleados import insertar_empleados
+from Insercion_datos.Insertar_productos import insertar_productos
+from Insercion_datos.Insertar_inventario import insertar_inventario
+from Insercion_datos.Insertar_ventas import insertar_ventas
+from Insercion_datos.Insertar_detalle_ventas import insertar_detalle_ventas
+from Insercion_datos.Insertar_proveedores_productos import insertar_proveedor_producto
+from Insercion_datos.Insertar_compras import insertar_compras
+
+print("Iniciando carga de datos...")
+
+insertar_categorias()
+insertar_marcas()
+insertar_colores()
+insertar_tallas()
+insertar_generos()
+insertar_metodos_pago()
+insertar_sucursales()
+insertar_proveedores()
+insertar_clientes()
+insertar_empleados()
+insertar_productos()
+insertar_inventario()
+insertar_ventas()
+insertar_detalle_ventas()
+insertar_proveedor_producto()
+insertar_compras()
